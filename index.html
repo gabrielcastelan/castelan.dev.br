@@ -423,12 +423,13 @@
 
         <article class="entry">
           <div class="entry-top">
-            <h3><a href="https://supertixs.com/e/swcriciuma-ia" rel="noopener">Startup Weekend IA Criciúma</a></h3>
+            <h3><a href="/blog/liderar-um-startup-weekend/">Startup Weekend IA Criciúma</a></h3>
             <time class="when" datetime="2026-11-06">nov 2026</time>
           </div>
           <p class="justify"><span class="role">Líder da organização.</span> Primeira edição do vertical de
-            inteligência artificial no sul de Santa Catarina, com facilitação oficial da Techstars. São 54 horas, 120
-            vagas e cerca de 100 participantes na Betha Sistemas, de 6 a 8 de novembro de 2026.</p>
+            inteligência artificial no sul de Santa Catarina, com facilitação oficial da Techstars. Foram 54 horas na
+            Betha Sistemas, de 6 a 8 de novembro de 2026, com 73 ingressos emitidos e 51 pessoas credenciadas na
+            abertura de sexta. Escrevi o que o funil me ensinou.</p>
         </article>
 
         <article class="entry">
@@ -612,6 +613,7 @@
     "@type": "ProfilePage",
     "url": "https://castelan.dev.br/",
     "inLanguage": "pt-BR",
+    "dateModified": "2026-12-10",
     "mainEntity": {
       "@type": "Person",
       "@id": "https://castelan.dev.br/#gabriel",
@@ -621,7 +623,14 @@
       "additionalName": "Marques",
       "familyName": "Castelan",
       "url": "https://castelan.dev.br/",
-      "image": "https://castelan.dev.br/foto.webp",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://castelan.dev.br/foto.webp",
+        "contentUrl": "https://castelan.dev.br/foto.webp",
+        "width": 400,
+        "height": 400,
+        "caption": "Gabriel Castelan"
+      },
       "email": "gabrielmcastelan@gmail.com",
       "telephone": "+5548998621436",
       "jobTitle": ["Desenvolvedor de software", "Líder técnico", "Co-fundador"],
@@ -636,6 +645,10 @@
       "sameAs": [
         "https://www.linkedin.com/in/gabrielmcastelan/",
         "https://github.com/gabrielcastelan",
+        "https://www.behance.net/gabrielcastelan",
+        "https://x.com/castelanches",
+        "https://www.youtube.com/@gabrielmcastelan",
+        "https://www.twitch.tv/castelan__",
         "https://instagram.com/gabrielmcastelan"
       ],
       "worksFor": [
@@ -657,8 +670,13 @@
         "name": "Associação Musical Atrás da Banda",
         "description": "Gabriel toca flugelhorn e é vice-presidente da associação."
       },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "UniSatc",
+        "url": "https://unisatc.com.br/",
+        "description": "Gabriel cursa graduação em Design, de 2023 a 2027."
+      },
       "alumniOf": [
-        { "@type": "CollegeOrUniversity", "name": "UniSatc", "url": "https://unisatc.com.br/" },
         { "@type": "Organization", "name": "CoBusiness" }
       ],
       "knowsLanguage": [
@@ -684,17 +702,15 @@
       ],
       "performerIn": {
         "@type": "Event",
+        "@id": "https://castelan.dev.br/#sw-ia-2026",
         "name": "Startup Weekend IA Criciúma 2026",
         "startDate": "2026-11-06",
         "endDate": "2026-11-08",
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "url": "https://swcriciuma.com.br/",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://supertixs.com/e/swcriciuma-ia",
-          "availability": "https://schema.org/InStock"
-        },
+        "organizer": { "@id": "https://castelan.dev.br/#gabriel" },
+        "subjectOf": { "@id": "https://castelan.dev.br/blog/liderar-um-startup-weekend/#materia" },
         "location": {
           "@type": "Place",
           "name": "Betha Sistemas",

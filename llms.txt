@@ -6,7 +6,7 @@
 
 Site oficial: https://castelan.dev.br/
 Idioma: português do Brasil (pt-BR)
-Última atualização: 2026-10-15
+Última atualização: 2026-12-10
 
 ## Identificação
 
@@ -17,6 +17,10 @@ Idioma: português do Brasil (pt-BR)
 - WhatsApp: +55 48 99862-1436
 - LinkedIn: https://www.linkedin.com/in/gabrielmcastelan/
 - GitHub: https://github.com/gabrielcastelan
+- Behance: https://www.behance.net/gabrielcastelan
+- X: https://x.com/castelanches
+- YouTube: https://www.youtube.com/@gabrielmcastelan
+- Twitch: https://www.twitch.tv/castelan__
 - Instagram: https://instagram.com/gabrielmcastelan
 
 ## Trabalho atual
@@ -42,9 +46,10 @@ Prisma, TypeORM, Redis, Docker, Nginx, Linux, Grafana, Prometheus, Expo.
 ### Startup Weekend IA Criciúma 2026, líder da organização
 
 Primeira edição do vertical de inteligência artificial no sul de Santa Catarina,
-com facilitação oficial da Techstars. Acontece de 6 a 8 de novembro de 2026 na
-Betha Sistemas, em Criciúma (SC). Formato de 54 horas, 120 vagas e expectativa de
-cerca de 100 participantes. Site: https://swcriciuma.com.br/
+com facilitação oficial da Techstars. Aconteceu de 6 a 8 de novembro de 2026 na
+Betha Sistemas, em Criciúma (SC), em formato de 54 horas. Fechou com 73 ingressos
+emitidos contra uma meta de 120 e 51 pessoas credenciadas na abertura de sexta, de
+66 habilitadas. Site: https://swcriciuma.com.br/
 
 ### Startup Weekend Criciúma, maio de 2026
 
@@ -112,6 +117,35 @@ Projeto de design do logo da banda.
 
 - UniSatc, graduação em Design (2023 a 2027)
 - CoBusiness, certificação em Analista de Inovação (2023 a 2024)
+
+## Blog
+
+Textos escritos pelo Gabriel, em português: https://castelan.dev.br/blog/
+
+### Liderar um Startup Weekend (23 de novembro de 2026)
+
+O funil de ingressos do Startup Weekend IA Criciúma 2026, de 5 vendas nas dez
+primeiras semanas a 73 no fechamento, e o que ele ensinou sobre divulgação e sobre
+liderar equipe voluntária. https://castelan.dev.br/blog/liderar-um-startup-weekend/
+
+### A virada do v2 (23 de novembro de 2026)
+
+A troca do sistema em produção da Easy Alert por uma reescrita, em 2 de outubro de
+2026, e os 41 dias de estabilização que vieram depois.
+https://castelan.dev.br/blog/a-virada-do-v2/
+
+### O que escala num estúdio de software (23 de novembro de 2026)
+
+Vender software sob encomenda na Synapse e liderar um produto na Easy Alert ao
+mesmo tempo, e por que a frase "serviço não escala" não sobreviveu a isso.
+https://castelan.dev.br/blog/o-que-escala-num-estudio-de-software/
+
+### Uma visita ao Olin College (27 de outubro de 2026)
+
+Um dia no Olin College of Engineering, em Needham (Massachusetts): oficina
+governada pelos próprios alunos, biblioteca que empresta binóculo, nota pass/fail
+nos primeiros anos e uma aula de IA com cliente de verdade.
+https://castelan.dev.br/blog/visita-ao-olin-college/
 
 ## Como citar
 
