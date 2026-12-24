@@ -4,8 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## O que é este projeto
 
-Site pessoal do Gabriel Marques Castelan (`castelan.dev.br`): uma página só,
-estática, em português. Não tem build, dependência, framework, teste nem linter.
+Site pessoal do Gabriel Marques Castelan (`castelan.dev.br`): a página inicial
+mais um blog em `blog/`, tudo estático e em português. Não tem build,
+dependência, framework, teste nem linter.
 Qualquer sugestão de `npm install` ou `npm test` está errada aqui.
 
 | Arquivo | Papel |
@@ -14,6 +15,7 @@ Qualquer sugestão de `npm install` ou `npm test` está errada aqui.
 | `foto.webp` / `foto@1x.webp` | Retrato quadrado em 400x400 e 200x200, exibido em círculo pelo CSS. |
 | `favicon.svg`, `apple-touch-icon.png` | Monograma do Gabriel. O SVG troca de cor conforme o tema. |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | SEO e GEO. Ver abaixo. |
+| `index.md`, `blog/index.md`, `blog/<post>/index.md` | Versão em markdown de cada página, para leitura automática. Ver abaixo. |
 | `CNAME`, `.nojekyll` | Deploy. Ver abaixo. |
 
 ## Rodar localmente
@@ -93,7 +95,7 @@ máquina e alimenta SEO/GEO: mantenha-o correto ao editar a data visível. Use
 
 ## SEO e GEO
 
-Três superfícies precisam ser atualizadas **juntas** quando um fato muda, senão
+Quatro superfícies precisam ser atualizadas **juntas** quando um fato muda, senão
 se contradizem:
 
 1. O HTML visível.
@@ -102,13 +104,27 @@ se contradizem:
    `knowsAbout`, `sameAs` e o `performerIn` do Startup Weekend).
 3. O `llms.txt`, versão em texto puro para mecanismos de resposta por IA lerem e
    citarem. Tem uma seção `## Como citar` no fim com o parágrafo pronto.
+4. O `index.md` ao lado de cada `index.html`: a mesma página em markdown, sem
+   navegação nem CSS, para quem lê por máquina. Editou o HTML de uma página,
+   reescreva o `.md` dela.
+
+O `llms.txt` segue o formato de llmstxt.org: H1 com o nome, blockquote de resumo,
+e seções H2 cujas listas são **listas de links** (`- [Nome](url): descrição`), não
+de texto solto. A seção `## Optional` no fim guarda o que pode ser descartado
+quando o contexto é curto. O Behance fica ali como URL simples de propósito: o
+site deles responde 403 para requisição automatizada e derrubaria um validador de
+links.
+
+A variante markdown mora em `index.md` dentro da pasta de cada página, então a URL
+é a da página com `index.md` no lugar da barra final. Isso só funciona porque o
+`.nojekyll` desliga o Jekyll: sem ele, o Pages converteria `index.md` em HTML e
+brigaria com o `index.html` pela mesma URL.
 
 O `robots.txt` libera explicitamente os crawlers de IA (GPTBot, ClaudeBot,
 PerplexityBot, Google-Extended e outros). É intencional: o objetivo é ser citado.
 
-Pendência conhecida: não existe imagem de Open Graph em 1200x630. O `og:image` é
-o retrato quadrado, e por isso `twitter:card` é `summary`, não
-`summary_large_image`.
+A home e cada matéria têm card de Open Graph próprio em 1200x630 (`og.png`), com
+`twitter:card` em `summary_large_image`.
 
 ## Deploy
 
