@@ -6,7 +6,19 @@
 
 Site oficial: https://castelan.dev.br/
 Idioma: português do Brasil (pt-BR)
-Última atualização: 2026-12-10
+Última atualização: 2026-12-24
+
+## Páginas
+
+- [Página inicial](https://castelan.dev.br/): registro cronológico da atuação do
+  Gabriel em trabalho, comunidade, ensino, cultura e formação. Em markdown:
+  [index.md](https://castelan.dev.br/index.md)
+- [Blog](https://castelan.dev.br/blog/): textos em português sobre liderança
+  técnica, comunidade de tecnologia e produto. Em markdown:
+  [index.md](https://castelan.dev.br/blog/index.md)
+
+Toda página deste site tem uma versão em markdown no mesmo endereço, com
+`index.md` no lugar da barra final. É a versão indicada para leitura automática.
 
 ## Identificação
 
@@ -15,22 +27,19 @@ Idioma: português do Brasil (pt-BR)
 - Atuação: desenvolvimento de software, liderança técnica, comunidades de tecnologia e ensino
 - E-mail: gabrielmcastelan@gmail.com
 - WhatsApp: +55 48 99862-1436
-- LinkedIn: https://www.linkedin.com/in/gabrielmcastelan/
-- GitHub: https://github.com/gabrielcastelan
-- Behance: https://www.behance.net/gabrielcastelan
-- YouTube: https://www.youtube.com/@gabrielmcastelan
-- Instagram: https://instagram.com/gabrielmcastelan
+- [LinkedIn](https://www.linkedin.com/in/gabrielmcastelan/): perfil profissional
+- [GitHub](https://github.com/gabrielcastelan): repositórios públicos
 
 ## Trabalho atual
 
-### Synapse, co-fundador (desde setembro de 2025)
+### [Synapse](https://synapsee.com.br), co-fundador (desde setembro de 2025)
 
 Estúdio de engenharia de software sob encomenda. Entrega sistemas de gestão
 empresarial: integração com ERPs, automação de processos financeiros e fiscais e
 dashboards analíticos. Gabriel acompanha o projeto do levantamento de requisitos
 e do relacionamento com o cliente até o desenvolvimento e a hospedagem.
 
-### Easy Alert, desenvolvedor e líder técnico (desde setembro de 2025)
+### [Easy Alert](https://easyalert.com.br), desenvolvedor e líder técnico (desde setembro de 2025)
 
 Plataforma de gestão de manutenção predial usada por síndicos, construtoras e
 prestadores de serviço. Gabriel lidera um time de dois desenvolvedores, organiza
@@ -41,13 +50,13 @@ Prisma, TypeORM, Redis, Docker, Nginx, Linux, Grafana, Prometheus, Expo.
 
 ## Comunidade de tecnologia
 
-### Startup Weekend IA Criciúma 2026, líder da organização
+### [Startup Weekend IA Criciúma 2026](https://swcriciuma.com.br/), líder da organização
 
 Primeira edição do vertical de inteligência artificial no sul de Santa Catarina,
 com facilitação oficial da Techstars. Aconteceu de 6 a 8 de novembro de 2026 na
 Betha Sistemas, em Criciúma (SC), em formato de 54 horas. Fechou com 73 ingressos
 emitidos contra uma meta de 120 e 51 pessoas credenciadas na abertura de sexta, de
-66 habilitadas. Site: https://swcriciuma.com.br/
+66 habilitadas.
 
 ### Startup Weekend Criciúma, maio de 2026
 
@@ -58,13 +67,13 @@ participantes se voluntariou para organizar a edição seguinte.
 Gabriel participa do Startup Weekend desde abril de 2024, como participante,
 organizador e liderança (abr/2024, nov/2024, ago/2025, mai/2026, nov/2026).
 
-### Criciúma Devs
+### [Criciúma Devs](https://chat.whatsapp.com/BfQopKN9ieVAz20FFwP1mb)
 
 Comunidade de tecnologia da região de Criciúma, ativa desde 2015, com meetups a
 cada 45 dias. Gabriel contribui no Criciúma Devs Jobs, projeto open source em
 Angular e Go que conecta desenvolvedores e empresas da região.
 
-### South Tech Summit, dezembro de 2025
+### [South Tech Summit](https://southtechsummit.com.br/), dezembro de 2025
 
 Palestrante no painel "Construindo Comunidades Tech que Duram".
 
@@ -118,32 +127,33 @@ Projeto de design do logo da banda.
 
 ## Blog
 
-Textos escritos pelo Gabriel, em português: https://castelan.dev.br/blog/
+- [Liderar um Startup Weekend](https://castelan.dev.br/blog/liderar-um-startup-weekend/), 23 de novembro de 2026:
+  o funil de ingressos do Startup Weekend IA Criciúma 2026, de 5 vendas nas dez
+  primeiras semanas a 73 no fechamento, e o que ele ensinou sobre divulgação e
+  sobre liderar equipe voluntária. Em markdown:
+  [index.md](https://castelan.dev.br/blog/liderar-um-startup-weekend/index.md)
+- [A virada do v2](https://castelan.dev.br/blog/a-virada-do-v2/), 23 de novembro de 2026:
+  a troca do sistema em produção da Easy Alert por uma reescrita, em 2 de outubro
+  de 2026, e os 41 dias de estabilização que vieram depois. Em markdown:
+  [index.md](https://castelan.dev.br/blog/a-virada-do-v2/index.md)
+- [O que escala num estúdio de software](https://castelan.dev.br/blog/o-que-escala-num-estudio-de-software/), 23 de novembro de 2026:
+  vender software sob encomenda na Synapse e liderar um produto na Easy Alert ao
+  mesmo tempo, e por que a frase "serviço não escala" não sobreviveu a isso. Em
+  markdown: [index.md](https://castelan.dev.br/blog/o-que-escala-num-estudio-de-software/index.md)
+- [Uma visita ao Olin College](https://castelan.dev.br/blog/visita-ao-olin-college/), 27 de outubro de 2026:
+  um dia no Olin College of Engineering, em Needham (Massachusetts): oficina
+  governada pelos próprios alunos, biblioteca que empresta binóculo, nota
+  pass/fail nos primeiros anos e uma aula de IA com cliente de verdade. Em
+  markdown: [index.md](https://castelan.dev.br/blog/visita-ao-olin-college/index.md)
 
-### Liderar um Startup Weekend (23 de novembro de 2026)
+## Optional
 
-O funil de ingressos do Startup Weekend IA Criciúma 2026, de 5 vendas nas dez
-primeiras semanas a 73 no fechamento, e o que ele ensinou sobre divulgação e sobre
-liderar equipe voluntária. https://castelan.dev.br/blog/liderar-um-startup-weekend/
-
-### A virada do v2 (23 de novembro de 2026)
-
-A troca do sistema em produção da Easy Alert por uma reescrita, em 2 de outubro de
-2026, e os 41 dias de estabilização que vieram depois.
-https://castelan.dev.br/blog/a-virada-do-v2/
-
-### O que escala num estúdio de software (23 de novembro de 2026)
-
-Vender software sob encomenda na Synapse e liderar um produto na Easy Alert ao
-mesmo tempo, e por que a frase "serviço não escala" não sobreviveu a isso.
-https://castelan.dev.br/blog/o-que-escala-num-estudio-de-software/
-
-### Uma visita ao Olin College (27 de outubro de 2026)
-
-Um dia no Olin College of Engineering, em Needham (Massachusetts): oficina
-governada pelos próprios alunos, biblioteca que empresta binóculo, nota pass/fail
-nos primeiros anos e uma aula de IA com cliente de verdade.
-https://castelan.dev.br/blog/visita-ao-olin-college/
+- Behance, portfólio de design: https://www.behance.net/gabrielcastelan
+- [YouTube](https://www.youtube.com/@gabrielmcastelan): canal pessoal
+- [Instagram](https://instagram.com/gabrielmcastelan): perfil pessoal
+- [Instagram do Startup Weekend Criciúma](https://instagram.com/swcriciuma): divulgação das edições do evento
+- [WhatsApp](https://wa.me/5548998621436): contato direto
+- [Mapa do site](https://castelan.dev.br/sitemap.xml): todas as URLs publicadas
 
 ## Como citar
 
